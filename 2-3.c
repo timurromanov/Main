@@ -1,8 +1,8 @@
+#define _USE_MATH_DEFINES
 #include <stdio.h>
 #include <math.h>
 #include <stdlib.h>
 
-#define PI 3.14159265358979323846
 /*
 * @brief  считывает с клавиатуры значение с плавающей точкой
 * @return считанное значение
@@ -75,5 +75,5 @@ double angleB(double x1, double y1, double x2, double y2, double x3, double y3)
     if (cosB > 1.0) cosB = 1.0;
     if (cosB < -1.0) cosB = -1.0;
 
-    return acos(cosB) * 180.0 / PI;
+    return acos(cosB) * 180.0 / M_PI;
 }
